@@ -1,5 +1,5 @@
-`List<String>` introducePicture 活动介绍图片
-long createUserId 创建人用户id
+1. `List<String>` introducePicture 活动介绍图片
+1. long createUserId 创建人用户id
 3. [AddressInfo](https://github.com/Jarven89/Udriving_Server/wiki/%E5%AE%9E%E4%BD%93%E7%B1%BB%EF%BC%9AAddressInfo-%E5%9C%B0%E5%9D%80%E4%BF%A1%E6%81%AF) departAddressInfo 出发地信息
 4. [AddressInfo](https://github.com/Jarven89/Udriving_Server/wiki/%E5%AE%9E%E4%BD%93%E7%B1%BB%EF%BC%9AAddressInfo-%E5%9C%B0%E5%9D%80%E4%BF%A1%E6%81%AF) destinationAddressInfo 目的地信息
 5. long departTimestamp 出发时间
