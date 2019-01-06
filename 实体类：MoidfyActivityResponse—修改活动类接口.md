@@ -1,0 +1,1 @@
+1. boolean operationResult 操作结果
