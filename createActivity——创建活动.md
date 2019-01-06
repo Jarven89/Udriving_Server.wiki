@@ -52,4 +52,10 @@ createActivity
 2. message：业务执行状态说明（type:String）
 3. data：返回数据（type:String）
 # 返回示例：
-`{"code": 0,"message": null,"data": "7"}`
+`{
+    "code": 0,
+    "message": null,
+    "data": {
+        "id": 2019010615270001
+    }
+}`
