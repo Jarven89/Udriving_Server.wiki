@@ -1,8 +1,8 @@
 # 接口名：
 createActivity
 # 接口入参
-1. String title 活动名
-2. List<[String](https://docs.oracle.com/javase/8/docs/api/index.html)> introducePicture 活动介绍图片
+1. `String title 活动名`
+2. List<String> introducePicture 活动介绍图片``
 3. String createUserId 创建人用户id
 4. String createNikeName 创建人昵称
 5. [AddressInfo](https://github.com/Jarven89/Udriving_Server/wiki/AddressInfo-%E5%9C%B0%E5%9D%80%E4%BF%A1%E6%81%AF%E5%AE%9E%E4%BD%93%E7%B1%BB) departAddressInfo 出发地信息
