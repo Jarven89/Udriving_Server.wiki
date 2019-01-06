@@ -3,7 +3,7 @@ approvalActivityById
 # 请求方式：
 GET
 # 接口入参：
-1. int id
+1. int id 活动id
 # 入参示例：
 # 接口返回：
 1. short code 接口响应状态
