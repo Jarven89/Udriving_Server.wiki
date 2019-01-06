@@ -12,7 +12,7 @@ createActivity
 9. `float estimateCost 预估费用`
 10. `String introduce 活动介绍`
 11. `String notes 注意事项`
-12. List<[AddressInfo](https://github.com/Jarven89/Udriving_Server/wiki/AddressInfo-%E5%9C%B0%E5%9D%80%E4%BF%A1%E6%81%AF%E5%AE%9E%E4%BD%93%E7%B1%BB) > approachCoordinate 途径地坐标
+12. List<[AddressInfo](https://github.com/Jarven89/Udriving_Server/wiki/AddressInfo-%E5%9C%B0%E5%9D%80%E4%BF%A1%E6%81%AF%E5%AE%9E%E4%BD%93%E7%B1%BB)> approachCoordinate 途径地坐标
 # 入参示例：
 `{
 	"title": "大同之行",
