@@ -1,18 +1,18 @@
 # 接口名：
 createActivity
 # 接口入参
-1. String title 活动名
-2. List<String> introducePicture 活动介绍图片
-3. String createUserId 创建人用户id
-4. String createNikeName 创建人昵称
-5. AddressInfo departAddressInfo 出发地信息
-6. AddressInfo destinationAddressInfo 目的地信息
-7. long departTimestamp 出发时间
-8. long backTimestamp 返回时间
-9. float estimateCost 预估费用
-10. String introduce 活动介绍
-11. String notes 注意事项
-12. List<AddressInfo> approachCoordinate 途径地坐标
+1. `String title 活动名`
+2. `List<String> introducePicture 活动介绍图片`
+3. `String createUserId 创建人用户id`
+4. `String createNikeName 创建人昵称`
+5. `AddressInfo departAddressInfo 出发地信息`
+6. `AddressInfo destinationAddressInfo 目的地信息`
+7. `long departTimestamp 出发时间`
+8. `long backTimestamp 返回时间`
+9. `float estimateCost 预估费用`
+10. `String introduce 活动介绍`
+11. `String notes 注意事项`
+12. `List<AddressInfo> approachCoordinate 途径地坐标`
 # 入参示例：
 `{
 	"title": "大同之行",
