@@ -1,8 +1,8 @@
 # 接口名：
 createActivity
-# 请求方式
+# 请求方式：
 POST
-# 接口入参
+# 接口入参：
 1. `String title 活动名`
 2. `List<String> introducePicture 活动介绍图片`
 3. `String createUserId 创建人用户id`
@@ -48,11 +48,9 @@ POST
 	"introduce": "这是一次疯癫的旅行",
 	"notes": "1、注意带钱。\n2、注意带脑子。\n3、注意带身份证"
 }`
-# 接口返回
+# 接口返回：
 1.`short code 接口响应状态`
-
 2.`String message 接口响应状态描述`
-
 3.[CreateActivityResponse](https://github.com/Jarven89/Udriving_Server/wiki/%E5%AE%9E%E4%BD%93%E7%B1%BB%EF%BC%9ACreateActivityResponse%E2%80%94%E6%B4%BB%E5%8A%A8%E6%8E%A5%E5%8F%A3%E8%B0%83%E7%94%A8%E7%BB%93%E6%9E%9C) data 接口响应附带数据
 # 返回示例：
 `{
