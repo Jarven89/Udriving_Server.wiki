@@ -47,9 +47,9 @@ createActivity
 	"notes": "1、注意带钱。\n2、注意带脑子。\n3、注意带身份证"
 }`
 # 接口返回
-1. code：业务执行状态码（type:short）
-2. message：业务执行状态说明（type:String）
-3. data：返回数据（type:String）
+1.`short code 接口响应状态`
+2.`String message 接口响应状态描述`
+3. Object data 接口响应附带数据
 # 返回示例：
 `{
     "code": 0,
