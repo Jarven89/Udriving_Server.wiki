@@ -12,7 +12,7 @@ createActivity
 9. `float estimateCost 预估费用`
 10. `String introduce 活动介绍`
 11. `String notes 注意事项`
-12. `List<AddressInfo> approachCoordinate 途径地坐标`
+12. `List<> approachCoordinate 途径地坐标`
 # 入参示例：
 `{
 	"title": "大同之行",
