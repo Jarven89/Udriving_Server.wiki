@@ -1,16 +1,16 @@
-`List<String>` introducePicture 活动介绍图片
-long createUserId 创建人用户id
-AddressInfo departAddressInfo 出发地信息
-AddressInfo destinationAddressInfo 目的地信息
-long departTimestamp 出发时间
-long backTimestamp 返回时间
-String departTime 出发时间
-String backTime 返回时间
-short days 活动天数
-long lookOverNumber 查看次数
-`List<String>` memberIdList 成员列表
-String weChatFlockQrCode 微信群聊二维
-`List<String>` carNumber 参加活动的车辆牌号
-String pathImage 路线图片
-String notes 注意事项
-String approveOpinion 审批意见
+1. `List<String>` introducePicture 活动介绍图片
+2. long createUserId 创建人用户id
+3. AddressInfo departAddressInfo 出发地信息
+4. AddressInfo destinationAddressInfo 目的地信息
+5. long departTimestamp 出发时间
+6. long backTimestamp 返回时间
+7. String departTime 出发时间
+8. String backTime 返回时间
+9. short days 活动天数
+10. long lookOverNumber 查看次数
+11. `List<String>` memberIdList 成员列表
+12. String weChatFlockQrCode 微信群聊二维
+13. `List<String>` carNumber 参加活动的车辆牌号
+14. String pathImage 路线图片
+15. String notes 注意事项
+16. String approveOpinion 审批意见
