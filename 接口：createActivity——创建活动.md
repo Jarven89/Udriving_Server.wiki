@@ -1,5 +1,7 @@
 # 接口名：
 createActivity
+# 请求方式
+POST
 # 接口入参
 1. `String title 活动名`
 2. `List<String> introducePicture 活动介绍图片`
