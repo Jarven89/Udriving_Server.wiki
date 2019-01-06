@@ -1,1 +1,1 @@
-1. ActivityForDetail activityDetail 活动详情
+1.[ActivityForDetail](https://github.com/Jarven89/Udriving_Server/wiki/%E5%AE%9E%E4%BD%93%E7%B1%BB%EF%BC%9AActivityForDetail%E2%80%94%E4%BE%9B%E8%AF%A6%E6%83%85%E9%A1%B5%E4%BD%BF%E7%94%A8%E7%9A%84%E6%B4%BB%E5%8A%A8%E5%AE%9E%E4%BD%93%E7%B1%BB) activityDetail 活动详情
